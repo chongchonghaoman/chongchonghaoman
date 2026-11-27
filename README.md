@@ -1,109 +1,88 @@
 <a name="top"></a>
 
 <p align="center">
-  <img src="assets/metro-signal.svg" width="100%" alt="metro loe — Ideas meet working tools. A moving metro map connects product thinking, visual craft and AI workflows." />
+  <img src="assets/metro-hero.svg" width="100%" alt="METRO — 卢泳充 (LU YONGCHONG) · AI 工作流与产品落地" />
 </p>
 
-<p align="center">
-  <a href="#selected-work--精选作品"><img src="assets/nav-work.svg" width="160" height="44" alt="精选作品" /></a>
-  <a href="#open-source-contributions--开源贡献"><img src="assets/nav-oss.svg" width="160" height="44" alt="开源贡献" /></a>
-  <a href="#side-projects--实验与小工具"><img src="assets/nav-lab.svg" width="160" height="44" alt="实验与小工具" /></a>
-</p>
+3 年电商视觉设计经验，现专注 **AI 应用、工作流设计与团队 Skill 落地**（广州）。把日常重复的看片、修图、排版与交付动作拆成明确规则，做成团队直接调用的 Skill 与可打开使用的工具。
 
-# Hey, I'm metro.
-
-把想法做成能用的工具，也认真打磨它们的样子。
-
-I explore the space between **AI workflows, product thinking, and visual craft** — with projects you can actually open and inspect.
-
-[Explore my projects](https://github.com/chongchonghaoman?tab=repositories) · [Start with ViralX](https://github.com/chongchonghaoman/ViralX)
+**[个人网站与完整作品集 · metrolabs.mobi ↗](https://metrolabs.mobi)** · [全部 GitHub 仓库 ↗](https://github.com/chongchonghaoman?tab=repositories) · [邮件联系](mailto:lycluyongchong@163.com)
 
 ---
 
-<a name="work"></a>
+## 精选项目 · Featured
 
-## Selected work · 精选作品
+> 个人网站 [metrolabs.mobi](https://metrolabs.mobi) 收录并已在 GitHub 开源的代表项目。
 
-<a href="https://github.com/chongchonghaoman/ViralX"><img src="assets/project-viralx.svg" width="100%" alt="ViralX — 短视频证据工作台，查看项目" /></a>
+### 01 · RE:MEMORY — 贴入长文出卡片，自动安排复习
+`个人产品` · `AI 应用` · `PWA` · `FSRS-6`
 
-短视频证据工作台：从原片采集到带时间引用的分析与复刻脚本。 **[★ 7](https://github.com/chongchonghaoman/ViralX/stargazers)**
+<a href="https://github.com/chongchonghaoman/rememory">
+  <img src="assets/cover-rememory.png" width="100%" alt="RE:MEMORY — 候选卡审核、今日记忆率与沉浸式训练界面" />
+</a>
 
-<details>
-<summary>查看详情与界面</summary>
+贴入长文由 AI 拆出附带原文出处的记忆卡片，结合 FSRS-6 遗忘曲线自动安排每天的训练顺序；原生 ES 模块零构建 PWA，支持五维过滤与随时回跳原文语境。
 
-面向内容创作者与电商运营，提供 Web 与 Agent Skill 两种入口。关注原片核验、结论引用和失败恢复；不把分析报告当作流量保证。
+- **[GitHub 仓库 ↗](https://github.com/chongchonghaoman/rememory)** · **[在线体验 · lexiroam.metrolabs.mobi ↗](https://lexiroam.metrolabs.mobi)** · **[METRO 作品集页 ↗](https://metrolabs.mobi/#/project/rememory)**
 
-<p align="center"><img src="https://raw.githubusercontent.com/chongchonghaoman/ViralX/HEAD/static/assets/viralx-signal-orbit-1024.webp" width="360" alt="ViralX 原项目主视觉" /></p>
+---
 
-![ViralX 真实项目界面](https://raw.githubusercontent.com/chongchonghaoman/ViralX/HEAD/docs/assets/viralx-homepage.png)
+### 02 · dose — 放进相机 RAW，选胶片排版直接导出
+`个人产品` · `Windows 桌面端` · `光谱胶片调色` · `已开源`
 
-[使用说明 ↗](https://github.com/chongchonghaoman/ViralX) · <sub>Star 快照：2026-09-04</sub>
+<a href="https://github.com/chongchonghaoman/dose">
+  <img src="assets/cover-dose.webp" width="100%" alt="dose — 光谱胶片暗房调色与杂志排版工作台" />
+</a>
 
-</details>
+把选片、光谱胶片调色与多页杂志排版收进同一个 Windows 工作台，导入相机 RAW 即可调色，并排成多页摄影杂志或拼图直接导出。
 
-<a href="https://github.com/chongchonghaoman/vibe-web-auditor"><img src="assets/project-auditor.svg" width="100%" alt="vibe-web-auditor — 基于浏览器证据的网站审查，查看项目" /></a>
+- **[GitHub 仓库 ↗](https://github.com/chongchonghaoman/dose)** · **[下载 Windows 版 ↗](https://github.com/chongchonghaoman/dose/releases/latest)** · **[METRO 作品集页 ↗](https://metrolabs.mobi/#/project/dose)**
 
-基于真实浏览器证据，审查网站的界面、文案与页面逻辑。
+---
 
-<details>
-<summary>查看审查重点</summary>
+### 03 · ViralX — 短视频证据与逐秒拉片工作台
+`工作延伸` · `AI 视频分析` · `Web + Codex Skill` · `★ 11`
 
-把可用性问题与视觉模板感一起检查，用浏览器证据支持判断。[查看 Skill ↗](https://github.com/chongchonghaoman/vibe-web-auditor)
+<a href="https://github.com/chongchonghaoman/ViralX">
+  <img src="assets/cover-viralx.png" width="100%" alt="ViralX — 视频时间线拆解与结构证据界面" />
+</a>
 
-</details>
+从工作中反复研究参考视频的需求衍生而来：把原片采集、逐秒镜头取证与目标产品拍摄脚本改编串成工作台，同时支持网页界面与 Agent Skill 调用。
 
-<a href="https://github.com/chongchonghaoman/design-auto-orchestrator-kit"><img src="assets/project-orchestrator.svg" width="100%" alt="Design Orchestrator — Codex 设计 Skill 编排套件，查看项目" /></a>
+- **[GitHub 仓库 ↗](https://github.com/chongchonghaoman/ViralX)** · **[项目主页 · viralx.metrolabs.mobi ↗](https://viralx.metrolabs.mobi)** · **[METRO 作品集页 ↗](https://metrolabs.mobi/#/project/viralx)**
 
-为 Codex 设计任务选择合适的 Skill，并组织安装与调用流程。
+---
 
-<details>
-<summary>查看工作流</summary>
+> **更多作品集项目（未开源代码）**：个人产品 **[PIN](https://pin.metrolabs.mobi)**（票卡与随身资料管理），以及 4 个工作中的团队 AI Skill 案例（**红人视频封面 Skill**、**Gardenreet 商品视觉与 A+ 适配**、**51 张商品图片 Photoshop 批量交付**、**营销视觉一体化流程**），完整图文与演示见 **[metrolabs.mobi/#/work ↗](https://metrolabs.mobi/#/work)**。
 
-设计任务分类 → Skill 路由 → 安装与调用。[查看套件 ↗](https://github.com/chongchonghaoman/design-auto-orchestrator-kit)
+---
 
-</details>
-
-<a name="open-source"></a>
-
-## Open-source contributions · 开源贡献
-
-<a href="https://github.com/vibrantlabsai/ragas/pull/2990"><img src="assets/ragas-contribution.svg" width="100%" alt="Ragas 上游项目 15.6k Stars；PR #2990 文档与测试贡献，已提交尚未合并。核验于 2026-09-04。" /></a>
-
-补充评估覆盖率文档与缺失分数测试，让均值背后的有效样本数更清楚。 [查看 PR #2990 ↗](https://github.com/vibrantlabsai/ragas/pull/2990)
+## 其他项目 · More Repositories
 
 <details>
-<summary>查看贡献详情</summary>
+<summary><strong>展开查看其他开源项目、Agent Skill 与开源贡献（7 项）</strong></summary>
 
-以 `[0.8, NaN, NaN]` 为例：均值是 `0.8`，有效覆盖却只有 `1/3`。这条 PR 提供按指标查看均值与覆盖率的示例，并覆盖零分、部分缺失、全部缺失等测试；不修改聚合逻辑或结果 API。
+<br>
 
-<sub>Star 为上游仓库规模，非个人贡献量；数据核验于 2026-09-04，最新状态见 PR。</sub>
+### AI Agent Skills &amp; Workflows
 
-</details>
+| 项目 | 说明 | 仓库 |
+| :--- | :--- | :--- |
+| **oto-coach (Oto 音)** | 面向中文母语者的日语发音与系统课 Agent Skill（五十音到 N3，含音高曲线与基频测量） | [chongchonghaoman/oto-coach ↗](https://github.com/chongchonghaoman/oto-coach) |
+| **vibe-web-auditor** | 基于真实浏览器证据审查网站界面、文案与页面逻辑的只读审计 Skill | [chongchonghaoman/vibe-web-auditor ↗](https://github.com/chongchonghaoman/vibe-web-auditor) |
+| **design-auto-orchestrator-kit** | Codex 设计类 Skill 自动路由与一键安装套件 | [chongchonghaoman/design-auto-orchestrator-kit ↗](https://github.com/chongchonghaoman/design-auto-orchestrator-kit) |
+| **feline-health-advisory** | 猫咪健康与行为急症优先分诊 Agent Skill | [chongchonghaoman/feline-health-advisory ↗](https://github.com/chongchonghaoman/feline-health-advisory) |
 
-<a name="lab"></a>
+### 工具实验与开源贡献
 
-## Side projects · 实验与小工具
-
-<a href="https://github.com/chongchonghaoman/ValorantStretch"><img src="assets/project-valorant.svg" width="100%" alt="ValorantStretch — VALORANT 真拉伸与退出恢复工具，查看项目" /></a>
-
-VALORANT 真拉伸与退出恢复工具。
-
-<a href="https://github.com/chongchonghaoman/DesignMirror"><img src="assets/project-mirror.svg" width="100%" alt="DesignMirror — 从网页提取设计 token，查看项目" /></a>
-
-从网页提取设计 token。
-
-<details>
-<summary><b>A few things I care about</b></summary>
-
-先弄清问题，保留证据，打磨使用体验。用 AI 辅助实现，也保留自己的判断；具体贡献以仓库记录为准。
+| 项目 | 说明 | 链接 |
+| :--- | :--- | :--- |
+| **DesignMirror** | 从任意网页提取 Design Token 并导出可用 CSS 的分析工具 | [chongchonghaoman/DesignMirror ↗](https://github.com/chongchonghaoman/DesignMirror) |
+| **ValorantStretch** | Windows 4:3 真拉伸工具与退出恢复 | [chongchonghaoman/ValorantStretch ↗](https://github.com/chongchonghaoman/ValorantStretch) |
+| **Ragas PR #2990** | 为 LLM 评估框架 Ragas 补充缺失分数（`NaN`）下的覆盖率文档与单元测试 | [vibrantlabsai/ragas#2990 ↗](https://github.com/vibrantlabsai/ragas/pull/2990) |
 
 </details>
 
 ---
 
-<p>
-  <b>Different lines. Same curiosity.</b><br>
-  <sub>metro loe · <a href="https://github.com/chongchonghaoman">@chongchonghaoman</a></sub>
-</p>
-
-[↑ 返回简介](#hey-im-metro) · [浏览全部仓库 ↗](https://github.com/chongchonghaoman?tab=repositories)
+<sub>METRO · 卢泳充（LU YONGCHONG）· Guangzhou · [metrolabs.mobi ↗](https://metrolabs.mobi) · [↑ 回到顶部](#top)</sub>
