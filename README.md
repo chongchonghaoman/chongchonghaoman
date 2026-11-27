@@ -27,7 +27,20 @@
 
 ---
 
-### 02 · dose — 放进相机 RAW，选胶片排版直接导出
+### 02 · PIN — 票卡、随身夹与时光记录
+`个人产品` · `PWA + Electron` · `本地 OCR` · `已开源`
+
+<a href="https://github.com/chongchonghaoman/pin">
+  <img src="assets/cover-pin.png" width="100%" alt="PIN — 航班票卡、灵动岛与随身夹证件叠放界面" />
+</a>
+
+把预约截图、证件原件和回忆收进口袋：本地 OCR 识别生成 Apple Wallet 风格票卡，原图独立留存；护照与签证放入随身夹叠放查看，左滑撤回与回忆时间线统一收进三栏结构。
+
+- **[GitHub 仓库 ↗](https://github.com/chongchonghaoman/pin)** · **[在线体验 · pin.metrolabs.mobi ↗](https://pin.metrolabs.mobi)** · **[METRO 作品集页 ↗](https://metrolabs.mobi/#/project/pin)**
+
+---
+
+### 03 · dose — 放进相机 RAW，选胶片排版直接导出
 `个人产品` · `Windows 桌面端` · `光谱胶片调色` · `已开源`
 
 <a href="https://github.com/chongchonghaoman/dose">
@@ -40,7 +53,7 @@
 
 ---
 
-### 03 · ViralX — 短视频证据与逐秒拉片工作台
+### 04 · ViralX — 短视频证据与逐秒拉片工作台
 `工作延伸` · `AI 视频分析` · `Web + Codex Skill` · `★ 11`
 
 <a href="https://github.com/chongchonghaoman/ViralX">
@@ -53,7 +66,7 @@
 
 ---
 
-> **更多作品集项目（未开源代码）**：个人产品 **[PIN](https://pin.metrolabs.mobi)**（票卡与随身资料管理），以及 4 个工作中的团队 AI Skill 案例（**红人视频封面 Skill**、**Gardenreet 商品视觉与 A+ 适配**、**51 张商品图片 Photoshop 批量交付**、**营销视觉一体化流程**），完整图文与演示见 **[metrolabs.mobi/#/work ↗](https://metrolabs.mobi/#/work)**。
+> **更多作品集项目（工作中团队 Skill · 未开源代码）**：**红人视频封面 Skill**、**Gardenreet 商品视觉与 A+ 适配**、**51 张商品图片 Photoshop 批量交付**、**营销视觉一体化流程**，完整图文与演示见 **[metrolabs.mobi/#/work ↗](https://metrolabs.mobi/#/work)**。
 
 ---
 
