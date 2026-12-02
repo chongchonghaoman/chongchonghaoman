@@ -14,7 +14,20 @@
 
 > 个人网站 [metrolabs.mobi](https://metrolabs.mobi) 收录并已在 GitHub 开源的代表项目。
 
-### 01 · RE:MEMORY — 贴入长文出卡片，自动安排复习
+### 01 · PSStats — PS5 游玩时长、四档奖杯与三主题手机端
+`个人产品` · `PS5 ELF + PWA` · `电视扫码 15 分钟增量同步` · `已开源`
+
+<a href="https://github.com/chongchonghaoman/psstats">
+  <img src="assets/cover-psstats.png" width="100%" alt="PSStats — 白天模式外显四档奖杯、PlayStation App 复刻主题与黑夜模式个人资料" />
+</a>
+
+原生 PlayStation 5 主机伴侣应用与 iPhone PWA：在 PS5 运行伴侣端后电视展示二维码与 8 位短码，手机扫码绑定并签发可吊销 `psd2` 凭据；后台每 15 分钟按 SHA-256 增量同步游戏时长、四档奖杯与缺失封面（严格单向 `PS5 → 网站`），外显进度并支持白天、黑夜与 PlayStation App 三套主题即时切换。
+
+- **[GitHub 仓库 ↗](https://github.com/chongchonghaoman/psstats)** · **[在线体验 · ps.metrolabs.mobi ↗](https://ps.metrolabs.mobi)** · **[METRO 作品集页 ↗](https://metrolabs.mobi/#/project/psstats)**
+
+---
+
+### 02 · RE:MEMORY — 贴入长文出卡片，自动安排复习
 `个人产品` · `AI 应用` · `PWA` · `FSRS-6`
 
 <a href="https://github.com/chongchonghaoman/rememory">
@@ -27,7 +40,7 @@
 
 ---
 
-### 02 · PIN — 票卡、随身夹与时光记录
+### 03 · PIN — 票卡、随身夹与时光记录
 `个人产品` · `PWA + Electron` · `本地 OCR` · `已开源`
 
 <a href="https://github.com/chongchonghaoman/pin">
@@ -40,7 +53,7 @@
 
 ---
 
-### 03 · dose — 放进相机 RAW，选胶片排版直接导出
+### 04 · dose — 放进相机 RAW，选胶片排版直接导出
 `个人产品` · `Windows 桌面端` · `光谱胶片调色` · `已开源`
 
 <a href="https://github.com/chongchonghaoman/dose">
@@ -53,7 +66,7 @@
 
 ---
 
-### 04 · ViralX — 短视频证据与逐秒拉片工作台
+### 05 · ViralX — 短视频证据与逐秒拉片工作台
 `工作延伸` · `AI 视频分析` · `Web + Codex Skill` · `★ 11`
 
 <a href="https://github.com/chongchonghaoman/ViralX">

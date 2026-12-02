@@ -39,8 +39,9 @@
     <circle cx="606" cy="122" r="6" stroke="#4c8dff"/>
     <circle cx="708" cy="122" r="6" stroke="#4c8dff"/>
     <circle cx="564" cy="156" r="6" stroke="#2fcf86"/>
-    <circle cx="654" cy="156" r="6" stroke="#2fcf86"/>
-    <circle cx="732" cy="156" r="6" stroke="#2fcf86"/>
+    <circle cx="634" cy="156" r="6" stroke="#2fcf86"/>
+    <circle cx="704" cy="156" r="6" stroke="#2fcf86"/>
+    <circle cx="774" cy="156" r="6" stroke="#2fcf86"/>
   </g>
 
   <!-- Line labels -->
