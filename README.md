@@ -6,13 +6,13 @@
 
 3 年电商视觉设计经验，现专注 **AI 应用、工作流设计与团队 Skill 落地**（广州）。把日常重复的看片、修图、排版与交付动作拆成明确规则，做成团队直接调用的 Skill 与可打开使用的工具。
 
-**[个人网站与完整作品集 · metrolabs.mobi ↗](https://metrolabs.mobi)** · [DS5 Untethered 简体中文译者 ↗](https://github.com/Midzer00/ds5-untethered/pull/21) · [全部 GitHub 仓库 ↗](https://github.com/chongchonghaoman?tab=repositories) · [邮件联系](mailto:lycluyongchong@163.com)
+**[个人网站与完整作品集 · metrolabs.mobi ↗](https://metrolabs.mobi)** · [开源贡献 · DS5 Untethered ↓](#ds5-untethered) · [全部 GitHub 仓库 ↗](https://github.com/chongchonghaoman?tab=repositories) · [邮件联系](mailto:lycluyongchong@163.com)
 
 ---
 
 ## 精选项目 · Featured
 
-> 个人网站 [metrolabs.mobi](https://metrolabs.mobi) 收录并已在 GitHub 开源的代表项目。
+> 我的开源作品，以及我参与贡献的社区项目。[完整作品集 · metrolabs.mobi ↗](https://metrolabs.mobi)
 
 ### 01 · PSStats — PS5 游玩时长、四档奖杯与三主题手机端
 `个人产品` · `PS5 ELF + PWA` · `电视扫码 15 分钟增量同步` · `已开源`
@@ -27,7 +27,23 @@
 
 ---
 
-### 02 · RE:MEMORY — 贴入长文出卡片，自动安排复习
+<a name="ds5-untethered"></a>
+
+### 02 · DS5 Untethered — DualSense 无线触觉反馈与自适应扳机
+`开源贡献` · `Windows` · `DualSense`
+
+<!-- Official project cover: https://ds5untethered.com/assets/share2-en.jpg -->
+<a href="https://ds5untethered.com/">
+  <img src="assets/cover-ds5-untethered.jpg" width="100%" alt="白色 DualSense 手柄，上方是 DS5 Untethered 标志，下方是 Haptics and Triggers over Bluetooth 字样" />
+</a>
+
+DS5 Untethered 让 Windows 游戏把蓝牙连接的 DualSense 识别为有线手柄。支持的游戏可以无线传回原生触觉反馈和扳机阻力，玩家也可以为每款游戏单独保存反馈强度、按键映射和灯光设置。
+
+- **[项目官网 ↗](https://ds5untethered.com/)** · **[GitHub 仓库 ↗](https://github.com/Midzer00/ds5-untethered)** · **[我的贡献 · PR #21 ↗](https://github.com/Midzer00/ds5-untethered/pull/21)**
+
+---
+
+### 03 · RE:MEMORY — 贴入长文出卡片，自动安排复习
 `个人产品` · `AI 应用` · `PWA` · `FSRS-6`
 
 <a href="https://github.com/chongchonghaoman/rememory">
@@ -40,7 +56,7 @@
 
 ---
 
-### 03 · PIN — 票卡、随身夹与时光记录
+### 04 · PIN — 票卡、随身夹与时光记录
 `个人产品` · `PWA + Electron` · `本地 OCR` · `已开源`
 
 <a href="https://github.com/chongchonghaoman/pin">
@@ -53,7 +69,7 @@
 
 ---
 
-### 04 · dose — 放进相机 RAW，选胶片排版直接导出
+### 05 · dose — 放进相机 RAW，选胶片排版直接导出
 `个人产品` · `Windows 桌面端` · `光谱胶片调色` · `已开源`
 
 <a href="https://github.com/chongchonghaoman/dose">
@@ -66,7 +82,7 @@
 
 ---
 
-### 05 · ViralX — 短视频证据与逐秒拉片工作台
+### 06 · ViralX — 短视频证据与逐秒拉片工作台
 `工作延伸` · `AI 视频分析` · `Web + Codex Skill` · `★ 11`
 
 <a href="https://github.com/chongchonghaoman/ViralX">
@@ -86,7 +102,7 @@
 ## 其他项目 · More Repositories
 
 <details>
-<summary><strong>展开查看其他开源项目、Agent Skill 与开源贡献（8 项）</strong></summary>
+<summary><strong>展开查看其他开源项目、Agent Skill 与开源贡献（7 项）</strong></summary>
 
 <br>
 
@@ -105,7 +121,6 @@
 | :--- | :--- | :--- |
 | **DesignMirror** | 从任意网页提取 Design Token 并导出可用 CSS 的分析工具 | [chongchonghaoman/DesignMirror ↗](https://github.com/chongchonghaoman/DesignMirror) |
 | **ValorantStretch** | Windows 4:3 真拉伸工具与退出恢复 | [chongchonghaoman/ValorantStretch ↗](https://github.com/chongchonghaoman/ValorantStretch) |
-| **DS5 Untethered** | 为这款 Windows 手柄工具翻译了 1,145 条界面文案，涵盖 DualSense 配对、触觉反馈和自适应扳机设置。简体中文语言包已合并至主分支 | [已合并的 PR #21 ↗](https://github.com/Midzer00/ds5-untethered/pull/21) · [简体中文语言文件 ↗](https://github.com/Midzer00/ds5-untethered/blob/main/src/Kopru.Core/Localization/strings/zh-Hans.json) |
 | **Ragas PR #2990** | 为 LLM 评估框架 Ragas 补充缺失分数（`NaN`）下的覆盖率文档与单元测试 | [vibrantlabsai/ragas#2990 ↗](https://github.com/vibrantlabsai/ragas/pull/2990) |
 
 </details>
