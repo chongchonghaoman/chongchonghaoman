@@ -98,7 +98,7 @@ DS5 Untethered 让 Windows 游戏把蓝牙连接的 DualSense 识别为有线手
 ## 其他项目 · More Repositories
 
 <details>
-<summary><strong>展开查看其他开源项目、Agent Skill 与开源贡献（7 项）</strong></summary>
+<summary><strong>展开查看其他开源项目、Agent Skill 与开源贡献（4 项）</strong></summary>
 
 <br>
 
