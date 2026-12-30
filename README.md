@@ -106,17 +106,14 @@ DS5 Untethered 让 Windows 游戏把蓝牙连接的 DualSense 识别为有线手
 
 | 项目 | 说明 | 仓库 |
 | :--- | :--- | :--- |
-| **oto-coach (Oto 音)** | 面向中文母语者的日语发音与系统课 Agent Skill（五十音到 N3，含音高曲线与基频测量） | [chongchonghaoman/oto-coach ↗](https://github.com/chongchonghaoman/oto-coach) |
 | **vibe-web-auditor** | 基于真实浏览器证据审查网站界面、文案与页面逻辑的只读审计 Skill | [chongchonghaoman/vibe-web-auditor ↗](https://github.com/chongchonghaoman/vibe-web-auditor) |
-| **design-auto-orchestrator-kit** | Codex 设计类 Skill 自动路由与一键安装套件 | [chongchonghaoman/design-auto-orchestrator-kit ↗](https://github.com/chongchonghaoman/design-auto-orchestrator-kit) |
-| **feline-health-advisory** | 猫咪健康与行为急症优先分诊 Agent Skill | [chongchonghaoman/feline-health-advisory ↗](https://github.com/chongchonghaoman/feline-health-advisory) |
+| **design-auto-orchestrator-kit** | Codex 设计类 Skill 自动路由与一键安装套件 | [chongchonghaoman/design-
 
 ### 工具实验与开源贡献
 
 | 项目 | 说明 | 链接 |
 | :--- | :--- | :--- |
 | **DesignMirror** | 从任意网页提取 Design Token 并导出可用 CSS 的分析工具 | [chongchonghaoman/DesignMirror ↗](https://github.com/chongchonghaoman/DesignMirror) |
-| **ValorantStretch** | Windows 4:3 真拉伸工具与退出恢复 | [chongchonghaoman/ValorantStretch ↗](https://github.com/chongchonghaoman/ValorantStretch) |
 | **Ragas PR #2990** | 为 LLM 评估框架 Ragas 补充缺失分数（`NaN`）下的覆盖率文档与单元测试 | [vibrantlabsai/ragas#2990 ↗](https://github.com/vibrantlabsai/ragas/pull/2990) |
 
 </details>
