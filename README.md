@@ -4,8 +4,6 @@
   <img src="assets/metro-hero.svg" width="100%" alt="METRO — 卢泳充 (LU YONGCHONG) · AI 工作流与产品落地" />
 </p>
 
-3 年电商视觉设计经验，现专注 **AI 应用、工作流设计与团队 Skill 落地**（广州）。把日常重复的看片、修图、排版与交付动作拆成明确规则，做成团队直接调用的 Skill 与可打开使用的工具。
-
 **[个人网站与完整作品集 · metrolabs.mobi ↗](https://metrolabs.mobi)** · [开源贡献 · DS5 Untethered ↓](#user-content-02--ds5-untethered--dualsense-无线触觉反馈与自适应扳机) · [全部 GitHub 仓库 ↗](https://github.com/chongchonghaoman?tab=repositories) · [邮件联系](mailto:lycluyongchong@163.com)
 
 ---
